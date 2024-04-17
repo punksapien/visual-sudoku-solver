@@ -1,0 +1,19 @@
+# SudokuAI API Dependencies
+
+# FastAPI and server
+fastapi==0.112.4
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+pydantic-settings==2.4.0
+
+# ML/AI - TensorFlow with Metal for M1
+tensorflow==2.17.0
+tensorflow-metal==1.1.0
+keras==3.5.0
+
+# Computer Vision
+opencv-python==4.10.0.84
+numpy==1.26.4
+
+# Utilities
+python-dotenv==1.0.1
